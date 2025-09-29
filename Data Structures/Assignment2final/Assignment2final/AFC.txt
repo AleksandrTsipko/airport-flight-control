@@ -1,0 +1,16 @@
+Current time: 123:123
+                        DEPARTURES                        
+  FLIGHT NO     DESTINATION     TIME     DELAYED     EXPECTED-TIME
+    CZ727         PRAGUE        7:18
+    CY628         LARNACA        13:13
+    RO393         MILANO        16:34       DELAYED      ARRIVED
+    CU389         BERN        18:46
+Current time: 123:123
+                         ARRIVALS                         
+  FLIGHT NO     DESTINATION     TIME     DELAYED     EXPECTED-TIME
+    RU228         MOSCOW        3:17
+    FR592         PARIS        3:24       DELAYED      ARRIVED
+    CY345         SAINT-P        4:50
+    JA465         PORTO        4:53
+    IT488         ROME        5:15       DELAYED      ARRIVED
+    DE079         ZURICH        19:56
