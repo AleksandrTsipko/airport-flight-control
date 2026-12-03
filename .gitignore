@@ -1,0 +1,32 @@
+# Build output
+build/
+out/
+cmake-build-*/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.tlog
+*.idb
+*.ilk
+*.pdb
+*.obj
+*.exe
+*.recipe
+*.log
+
+# VS Code / CLion
+.vscode/
+.idea/
+
+# Generated at runtime by the program
+AFC.txt
